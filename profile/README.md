@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="anchor8.svg" alt="The Anchor8 mark, an 8 drawn as two octagons" width="72">
+  <img src="anchor8.svg" alt="Anchor8, its O a chomper eating three pellets" width="480">
 </p>
 
 <p align="center">
