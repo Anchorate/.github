@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Anchorate builds <a href="https://anchor8.net">Anchor8</a>, a control layer between AI agents and their tools.
+  Anchorate currently building <a href="https://anchor8.net">Anchor8</a>, a control layer between AI agents and their tools.
 </p>
 
 <p align="center">
