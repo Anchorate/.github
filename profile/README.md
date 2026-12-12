@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Anchorate/.github/blob/main/profile/claude-partner-network.svg"><img src="cpn-badge.svg" alt="Certified Services Partner, Claude Partner Network" width="276"></a>
+</p>
+
+<p align="center">
   Anchorate currently building <a href="https://anchor8.net">Anchor8</a>, a control layer between AI agents and their tools.
 </p>
 
