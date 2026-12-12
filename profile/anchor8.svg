@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Purpose: The favicon: the stop 8 (two octagons drawn as one line that crosses once) on the void tile. Related: src/components/logo.tsx -->
+  <rect width="64" height="64" rx="14" fill="#131210"/>
+  <path fill="#FAF6EE" fill-rule="evenodd" d="M27.42 56.00L20.95 49.53L20.95 40.37L28.31 33.01L30.99 35.69L24.74 41.94L24.74 47.96L28.99 52.21L35.01 52.21L39.26 47.96L39.26 41.94L20.95 23.63L20.95 14.47L27.42 8.00L36.58 8.00L43.05 14.47L43.05 23.63L35.69 30.99L33.01 28.31L39.26 22.06L39.26 16.04L35.01 11.79L28.99 11.79L24.74 16.04L24.74 22.06L43.05 40.37L43.05 49.53L36.58 56.00Z"/>
+</svg>
